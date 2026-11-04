@@ -88,8 +88,8 @@ export default function LandingPage() {
                 <MapPin className="w-10 h-10 text-primary mb-4" />
                 <h3 className="font-semibold text-lg mb-2">Map Every Issue</h3>
                 <p className="text-muted-foreground text-sm">
-                  Drop pins exactly where the problem is. No more "it&apos;s by
-                  the northeast corner" confusion.
+                  Drop pins exactly where the problem is. No more &quot;it&apos;s by
+                  the northeast corner&quot; confusion.
                 </p>
               </CardContent>
             </Card>
