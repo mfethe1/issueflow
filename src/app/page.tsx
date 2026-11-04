@@ -197,7 +197,10 @@ export default function LandingPage() {
             <span className="font-semibold">IssueFlow</span>
           </div>
           <p className="text-sm text-muted-foreground">
-            © 2026 Protelynx, Inc. Built for contractors.
+            © 2026 Protelynx, Inc. Built for contractors.{' '}
+            <a href="mailto:agents@protelynx.ai?subject=IssueFlow%20demo" className="underline hover:text-foreground">
+              Talk to us — agents@protelynx.ai
+            </a>
           </p>
         </div>
       </footer>
